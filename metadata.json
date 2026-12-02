@@ -1,0 +1,8 @@
+{
+  "name": "Happy Darshan Tour Travel Ayodhya",
+  "description": "Sacred pilgrimage booking, interactive offline Ayodhya map, AI itinerary planner, budget tracker, and secure travel vault for devotees visiting Ayodhya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
